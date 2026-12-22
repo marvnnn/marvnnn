@@ -22,9 +22,6 @@ I like building practical software end to end — from data structures and file 
 | [**EntrePares**](https://github.com/marvnnn/EntrePares_TP03) | Course-enrollment system with on-disk persistence, extensible hashing, B+ trees and an inverted index with TF-IDF ranking. Team project. | Java |
 | [**Analisado como Xadrez**](https://github.com/analisadocomoxadrez/analisadocomoxadrez.github.io) · [live](https://analisadocomoxadrez.github.io) | Links page and small shop for my channel, which breaks down movie and TV scenes as if they were chess games. | Vanilla JavaScript, HTML, CSS, GitHub Pages |
 
-## 🌱 Working on now
-
-- [**Bytecode interpreter**](https://github.com/marvnnn/tp-compiladores): a stack-based virtual machine for a tiny language, for my Compilers course (Python). The program loader is done; the VM is next.
 
 ## 📫 Get in touch
 
